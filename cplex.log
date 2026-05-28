@@ -1,0 +1,449 @@
+
+Log started (V22.1.1.0) Thu May 28 11:30:25 2026
+
+
+Problem 'model.lp' read.
+Read time = 1.75 sec. (79.40 ticks)
+Version identifier: 22.1.1.0 | 2022-11-27 | 9160aff4d
+Parallel mode: deterministic, using up to 12 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 10 threads...
+ * Starting primal Simplex on 1 thread...
+Tried aggregator 1 time.
+LP Presolve eliminated 269835 rows and 276665 columns.
+Aggregator did 5250 substitutions.
+Reduced LP has 75294 rows, 59070 columns, and 1477784 nonzeros.
+Presolve time = 0.78 sec. (947.79 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =          7231.837069
+Perturbation started.
+Iteration:  1313   Dual objective     =          7232.078300
+Iteration:  2080   Dual objective     =          7232.092276
+Iteration:  3373   Dual objective     =          7232.283627
+Iteration:  4196   Dual objective     =          7232.786907
+Iteration:  5309   Dual objective     =          7233.927433
+Iteration:  6209   Dual objective     =          8105.066940
+Iteration:  6999   Dual objective     =          9327.295660
+Iteration:  7512   Dual objective     =          9327.864803
+Iteration:  8307   Dual objective     =          9774.961852
+Iteration:  9038   Dual objective     =          9979.892383
+Iteration:  9830   Dual objective     =          9986.597881
+Iteration: 10588   Dual objective     =         10208.807347
+Iteration: 11384   Dual objective     =         10215.217852
+Iteration: 12133   Dual objective     =         10419.992827
+Iteration: 12976   Dual objective     =         10426.014605
+Iteration: 13726   Dual objective     =         10621.150500
+Iteration: 14548   Dual objective     =         10626.055033
+Iteration: 15381   Dual objective     =         10632.322664
+Iteration: 16141   Dual objective     =         10812.236149
+Iteration: 16973   Dual objective     =         10820.323365
+Iteration: 17795   Dual objective     =         10994.607628
+Iteration: 18465   Dual objective     =         11010.283502
+Iteration: 19300   Dual objective     =         11021.287603
+Iteration: 20092   Dual objective     =         11041.896828
+Iteration: 20898   Dual objective     =         11222.514869
+Iteration: 21656   Dual objective     =         11288.561354
+Iteration: 22398   Dual objective     =         11326.499969
+Iteration: 23207   Dual objective     =         11402.637755
+Iteration: 24054   Dual objective     =         12025.435692
+Iteration: 24669   Dual objective     =         12350.253380
+Iteration: 25603   Dual objective     =         12432.837837
+Iteration: 26312   Dual objective     =         12474.694938
+Iteration: 26998   Dual objective     =         12845.071847
+Iteration: 27583   Dual objective     =         13472.609878
+Iteration: 28482   Dual objective     =         13911.081586
+Iteration: 29059   Dual objective     =         13973.085116
+Iteration: 29740   Dual objective     =         14767.237029
+Iteration: 30659   Dual objective     =         14778.506036
+Iteration: 31349   Dual objective     =         14865.914809
+Iteration: 32066   Dual objective     =         14889.063768
+Iteration: 32795   Dual objective     =         14908.186687
+Iteration: 33493   Dual objective     =         14928.480823
+Iteration: 34343   Dual objective     =         15754.827886
+Iteration: 35084   Dual objective     =         15984.593053
+Iteration: 35705   Dual objective     =         16231.206933
+Iteration: 36706   Dual objective     =         16420.882549
+Iteration: 37431   Dual objective     =         16591.822400
+Iteration: 37895   Dual objective     =         17206.476540
+Iteration: 38385   Dual objective     =         17418.519850
+Iteration: 38936   Dual objective     =         17734.790804
+Iteration: 39698   Dual objective     =         18330.748889
+Iteration: 40435   Dual objective     =         18925.540850
+Iteration: 41268   Dual objective     =         19489.435033
+Iteration: 42231   Dual objective     =         19775.345052
+Iteration: 42856   Dual objective     =         20024.558447
+Iteration: 43485   Dual objective     =         20407.471066
+Iteration: 43980   Dual objective     =         20898.434666
+Iteration: 44400   Dual objective     =         20989.964757
+Iteration: 45024   Dual objective     =         21128.211596
+Iteration: 45578   Dual objective     =         21289.010595
+Iteration: 46063   Dual objective     =         21415.723038
+Iteration: 46589   Dual objective     =         21479.706412
+Iteration: 47138   Dual objective     =         21653.908634
+Markowitz threshold set to 0.1
+Iteration: 47509   Dual objective     =         21705.948909
+Iteration: 48078   Dual objective     =         21946.275931
+Iteration: 48734   Dual objective     =         22104.631885
+Iteration: 49395   Dual objective     =         22183.949670
+Elapsed time = 40.26 sec. (10001.14 ticks, 49909 iterations)
+Iteration: 49980   Dual objective     =         22312.015315
+Iteration: 50605   Dual objective     =         22420.139286
+Iteration: 51384   Dual objective     =         22557.670416
+Iteration: 51982   Dual objective     =         22627.419306
+Iteration: 52598   Dual objective     =         22718.799782
+Iteration: 53293   Dual objective     =         22781.728457
+Iteration: 53927   Dual objective     =         22836.858080
+Iteration: 54633   Dual objective     =         22908.575940
+Iteration: 55372   Dual objective     =         22986.317215
+Iteration: 56052   Dual objective     =         23026.941597
+Iteration: 56744   Dual objective     =         23069.778855
+Iteration: 57361   Dual objective     =         23097.755346
+Iteration: 58029   Dual objective     =         23139.872454
+Iteration: 58638   Dual objective     =         23153.102285
+Iteration: 59370   Dual objective     =         23168.306714
+Iteration: 59998   Dual objective     =         23181.584594
+Iteration: 60535   Dual objective     =         23197.160457
+Removing perturbation.
+
+Barrier solved model.
+
+
+Primal simplex - Optimal:  Objective =  2.3210983561e+04
+Solution time =   70.98 sec.  Iterations = 0 (0)
+Deterministic time = 13135.76 ticks  (185.05 ticks/sec)
+
+
+Solution written to file 'results.sol'.
+
+Log started (V22.1.1.0) Thu May 28 11:58:20 2026
+
+
+Problem 'model.lp' read.
+Read time = 2.41 sec. (79.22 ticks)
+Version identifier: 22.1.1.0 | 2022-11-27 | 9160aff4d
+Parallel mode: deterministic, using up to 12 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 10 threads...
+ * Starting primal Simplex on 1 thread...
+Tried aggregator 1 time.
+LP Presolve eliminated 269835 rows and 276665 columns.
+Aggregator did 5250 substitutions.
+Reduced LP has 75316 rows, 59070 columns, and 1478840 nonzeros.
+Presolve time = 0.80 sec. (948.04 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =          7231.837069
+Perturbation started.
+Iteration:   808   Dual objective     =          7232.065244
+Iteration:  1543   Dual objective     =          7232.091203
+Iteration:  2990   Dual objective     =          7232.123939
+Iteration:  3704   Dual objective     =          7342.164208
+Iteration:  4933   Dual objective     =          7941.350737
+Iteration:  5958   Dual objective     =          7976.959986
+Iteration:  6863   Dual objective     =          9492.506863
+Iteration:  7755   Dual objective     =         10546.324689
+Iteration:  8502   Dual objective     =         11052.698673
+Iteration:  9267   Dual objective     =         11056.682102
+Iteration:  9999   Dual objective     =         11296.100397
+Iteration: 10809   Dual objective     =         11300.159594
+Iteration: 11581   Dual objective     =         11520.570591
+Iteration: 12395   Dual objective     =         11525.159010
+Iteration: 13154   Dual objective     =         11729.466854
+Iteration: 13982   Dual objective     =         11734.152907
+Iteration: 14747   Dual objective     =         11928.311469
+Iteration: 15626   Dual objective     =         11934.228232
+Iteration: 16423   Dual objective     =         11941.616568
+Iteration: 17219   Dual objective     =         12123.658614
+Iteration: 18005   Dual objective     =         12130.338632
+Iteration: 18754   Dual objective     =         12305.394424
+Iteration: 19606   Dual objective     =         12326.487621
+Iteration: 20453   Dual objective     =         12364.448432
+Iteration: 21333   Dual objective     =         12548.692771
+Iteration: 22061   Dual objective     =         12723.471677
+Iteration: 22805   Dual objective     =         12755.582098
+Iteration: 23736   Dual objective     =         12791.693236
+Iteration: 24340   Dual objective     =         12882.684588
+Iteration: 25174   Dual objective     =         13122.703761
+Iteration: 25911   Dual objective     =         13707.510415
+Iteration: 26592   Dual objective     =         14002.139191
+Iteration: 27181   Dual objective     =         14270.217812
+Iteration: 27954   Dual objective     =         14451.195045
+Iteration: 28826   Dual objective     =         14557.432872
+Iteration: 29416   Dual objective     =         14689.193316
+Iteration: 30228   Dual objective     =         14950.968939
+Iteration: 31100   Dual objective     =         15356.586716
+Iteration: 31841   Dual objective     =         15470.923890
+Iteration: 32571   Dual objective     =         15574.704705
+Iteration: 33243   Dual objective     =         16213.574339
+Iteration: 33913   Dual objective     =         16812.274324
+Iteration: 34628   Dual objective     =         16885.684800
+Iteration: 35282   Dual objective     =         17506.694540
+Iteration: 36221   Dual objective     =         17939.198460
+Iteration: 36825   Dual objective     =         18039.481619
+Iteration: 37564   Dual objective     =         18153.129156
+Iteration: 38183   Dual objective     =         18836.673931
+Iteration: 38661   Dual objective     =         18989.763492
+Iteration: 39193   Dual objective     =         19081.897491
+Iteration: 39708   Dual objective     =         19230.339349
+Iteration: 40270   Dual objective     =         19725.183142
+Iteration: 40788   Dual objective     =         19900.913590
+Iteration: 41625   Dual objective     =         20266.111765
+Iteration: 42517   Dual objective     =         20705.625477
+Iteration: 43484   Dual objective     =         21194.095616
+Iteration: 44158   Dual objective     =         21468.621031
+Iteration: 44786   Dual objective     =         21711.781435
+Iteration: 45639   Dual objective     =         22008.721279
+Iteration: 46012   Dual objective     =         22053.815852
+Iteration: 46690   Dual objective     =         22392.050337
+Iteration: 47284   Dual objective     =         22609.366228
+Iteration: 47873   Dual objective     =         22709.434829
+Iteration: 48379   Dual objective     =         22797.330116
+Iteration: 48860   Dual objective     =         22951.807117
+Iteration: 49352   Dual objective     =         23049.527069
+Iteration: 49785   Dual objective     =         23114.052494
+Iteration: 50247   Dual objective     =         23152.241961
+Elapsed time = 13.67 sec. (10001.40 ticks, 50410 iterations)
+Iteration: 50725   Dual objective     =         23201.904531
+Markowitz threshold set to 0.1
+Iteration: 51175   Dual objective     =         23235.971372
+Iteration: 51821   Dual objective     =         23301.678309
+Iteration: 52470   Dual objective     =         23384.045642
+Iteration: 53060   Dual objective     =         23448.239637
+Iteration: 53703   Dual objective     =         23496.334011
+Iteration: 54412   Dual objective     =         23555.011745
+Removing perturbation.
+
+Barrier solved model.
+
+
+Primal simplex - Optimal:  Objective =  2.3705205492e+04
+Solution time =   17.97 sec.  Iterations = 0 (0)
+Deterministic time = 12777.13 ticks  (711.10 ticks/sec)
+
+
+Log started (V22.1.1.0) Thu May 28 12:29:07 2026
+
+
+Problem 'model.lp' read.
+Read time = 1.91 sec. (79.22 ticks)
+Version identifier: 22.1.1.0 | 2022-11-27 | 9160aff4d
+Parallel mode: deterministic, using up to 12 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 10 threads...
+ * Starting primal Simplex on 1 thread...
+Tried aggregator 1 time.
+LP Presolve eliminated 269835 rows and 276665 columns.
+Aggregator did 5250 substitutions.
+Reduced LP has 75316 rows, 59070 columns, and 1478840 nonzeros.
+Presolve time = 0.73 sec. (948.04 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =          7231.837069
+Perturbation started.
+Iteration:   808   Dual objective     =          7232.065244
+Iteration:  1543   Dual objective     =          7232.091203
+Iteration:  2990   Dual objective     =          7232.123939
+Iteration:  3704   Dual objective     =          7342.164208
+Iteration:  4933   Dual objective     =          7941.350737
+Iteration:  5958   Dual objective     =          7976.959986
+Iteration:  6863   Dual objective     =          9492.506863
+Iteration:  7755   Dual objective     =         10546.324689
+Iteration:  8502   Dual objective     =         11052.698673
+Iteration:  9267   Dual objective     =         11056.682102
+Iteration:  9999   Dual objective     =         11296.100397
+Iteration: 10809   Dual objective     =         11300.159594
+Iteration: 11581   Dual objective     =         11520.570591
+Iteration: 12395   Dual objective     =         11525.159010
+Iteration: 13154   Dual objective     =         11729.466854
+Iteration: 13982   Dual objective     =         11734.152907
+Iteration: 14747   Dual objective     =         11928.311469
+Iteration: 15626   Dual objective     =         11934.228232
+Iteration: 16423   Dual objective     =         11941.616568
+Iteration: 17219   Dual objective     =         12123.658614
+Iteration: 18005   Dual objective     =         12130.338632
+Iteration: 18754   Dual objective     =         12305.394424
+Iteration: 19606   Dual objective     =         12326.487621
+Iteration: 20453   Dual objective     =         12364.448432
+Iteration: 21333   Dual objective     =         12548.692771
+Iteration: 22061   Dual objective     =         12723.471677
+Iteration: 22805   Dual objective     =         12755.582098
+Iteration: 23736   Dual objective     =         12791.693236
+Iteration: 24340   Dual objective     =         12882.684588
+Iteration: 25174   Dual objective     =         13122.703761
+Iteration: 25911   Dual objective     =         13707.510415
+Iteration: 26592   Dual objective     =         14002.139191
+Iteration: 27181   Dual objective     =         14270.217812
+Iteration: 27954   Dual objective     =         14451.195045
+Iteration: 28826   Dual objective     =         14557.432872
+Iteration: 29416   Dual objective     =         14689.193316
+Iteration: 30228   Dual objective     =         14950.968939
+Iteration: 31100   Dual objective     =         15356.586716
+Iteration: 31841   Dual objective     =         15470.923890
+Iteration: 32571   Dual objective     =         15574.704705
+Iteration: 33243   Dual objective     =         16213.574339
+Iteration: 33913   Dual objective     =         16812.274324
+Iteration: 34628   Dual objective     =         16885.684800
+Iteration: 35282   Dual objective     =         17506.694540
+Iteration: 36221   Dual objective     =         17939.198460
+Iteration: 36825   Dual objective     =         18039.481619
+Iteration: 37564   Dual objective     =         18153.129156
+Iteration: 38183   Dual objective     =         18836.673931
+Iteration: 38661   Dual objective     =         18989.763492
+Iteration: 39193   Dual objective     =         19081.897491
+Iteration: 39708   Dual objective     =         19230.339349
+Iteration: 40270   Dual objective     =         19725.183142
+Iteration: 40788   Dual objective     =         19900.913590
+Iteration: 41625   Dual objective     =         20266.111765
+Iteration: 42517   Dual objective     =         20705.625477
+Iteration: 43484   Dual objective     =         21194.095616
+Iteration: 44158   Dual objective     =         21468.621031
+Iteration: 44786   Dual objective     =         21711.781435
+Iteration: 45639   Dual objective     =         22008.721279
+Iteration: 46012   Dual objective     =         22053.815852
+Iteration: 46690   Dual objective     =         22392.050337
+Iteration: 47284   Dual objective     =         22609.366228
+Iteration: 47873   Dual objective     =         22709.434829
+Iteration: 48379   Dual objective     =         22797.330116
+Iteration: 48860   Dual objective     =         22951.807117
+Iteration: 49352   Dual objective     =         23049.527069
+Iteration: 49785   Dual objective     =         23114.052494
+Iteration: 50247   Dual objective     =         23152.241961
+Elapsed time = 18.95 sec. (10001.40 ticks, 50410 iterations)
+Iteration: 50725   Dual objective     =         23201.904531
+Markowitz threshold set to 0.1
+Iteration: 51175   Dual objective     =         23235.971372
+Iteration: 51821   Dual objective     =         23301.678309
+Iteration: 52470   Dual objective     =         23384.045642
+Iteration: 53060   Dual objective     =         23448.239637
+Iteration: 53703   Dual objective     =         23496.334011
+Removing perturbation.
+
+Barrier solved model.
+
+
+Primal simplex - Optimal:  Objective =  2.3705205492e+04
+Solution time =   24.84 sec.  Iterations = 0 (0)
+Deterministic time = 12777.13 ticks  (514.29 ticks/sec)
+
+
+Solution written to file 'results.sol'.
+
+Log started (V22.1.1.0) Thu May 28 13:34:41 2026
+
+
+Problem 'model.lp' read.
+Read time = 1.73 sec. (79.22 ticks)
+Version identifier: 22.1.1.0 | 2022-11-27 | 9160aff4d
+Parallel mode: deterministic, using up to 12 threads for concurrent optimization:
+ * Starting dual Simplex on 1 thread...
+ * Starting Barrier on 10 threads...
+ * Starting primal Simplex on 1 thread...
+Tried aggregator 1 time.
+LP Presolve eliminated 269835 rows and 276665 columns.
+Aggregator did 5250 substitutions.
+Reduced LP has 75316 rows, 59070 columns, and 1478840 nonzeros.
+Presolve time = 0.75 sec. (948.04 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =          7231.837069
+Perturbation started.
+Iteration:   808   Dual objective     =          7232.065244
+Iteration:  1543   Dual objective     =          7232.091203
+Iteration:  2990   Dual objective     =          7232.123939
+Iteration:  3704   Dual objective     =          7342.164208
+Iteration:  4933   Dual objective     =          7941.350737
+Iteration:  5958   Dual objective     =          7976.959986
+Iteration:  6863   Dual objective     =          9492.506863
+Iteration:  7755   Dual objective     =         10546.324689
+Iteration:  8502   Dual objective     =         11052.698673
+Iteration:  9267   Dual objective     =         11056.682102
+Iteration:  9999   Dual objective     =         11296.100397
+Iteration: 10809   Dual objective     =         11300.159594
+Iteration: 11581   Dual objective     =         11520.570591
+Iteration: 12395   Dual objective     =         11525.159010
+Iteration: 13154   Dual objective     =         11729.466854
+Iteration: 13982   Dual objective     =         11734.152907
+Iteration: 14747   Dual objective     =         11928.311469
+Iteration: 15626   Dual objective     =         11934.228232
+Iteration: 16423   Dual objective     =         11941.616568
+Iteration: 17219   Dual objective     =         12123.658614
+Iteration: 18005   Dual objective     =         12130.338632
+Iteration: 18754   Dual objective     =         12305.394424
+Iteration: 19606   Dual objective     =         12326.487621
+Iteration: 20453   Dual objective     =         12364.448432
+Iteration: 21333   Dual objective     =         12548.692771
+Iteration: 22061   Dual objective     =         12723.471677
+Iteration: 22805   Dual objective     =         12755.582098
+Iteration: 23736   Dual objective     =         12791.693236
+Iteration: 24340   Dual objective     =         12882.684588
+Iteration: 25174   Dual objective     =         13122.703761
+Iteration: 25911   Dual objective     =         13707.510415
+Iteration: 26592   Dual objective     =         14002.139191
+Iteration: 27181   Dual objective     =         14270.217812
+Iteration: 27954   Dual objective     =         14451.195045
+Iteration: 28826   Dual objective     =         14557.432872
+Iteration: 29416   Dual objective     =         14689.193316
+Iteration: 30228   Dual objective     =         14950.968939
+Iteration: 31100   Dual objective     =         15356.586716
+Iteration: 31841   Dual objective     =         15470.923890
+Iteration: 32571   Dual objective     =         15574.704705
+Iteration: 33243   Dual objective     =         16213.574339
+Iteration: 33913   Dual objective     =         16812.274324
+Iteration: 34628   Dual objective     =         16885.684800
+Iteration: 35282   Dual objective     =         17506.694540
+Iteration: 36221   Dual objective     =         17939.198460
+Iteration: 36825   Dual objective     =         18039.481619
+Iteration: 37564   Dual objective     =         18153.129156
+Iteration: 38183   Dual objective     =         18836.673931
+Iteration: 38661   Dual objective     =         18989.763492
+Iteration: 39193   Dual objective     =         19081.897491
+Iteration: 39708   Dual objective     =         19230.339349
+Iteration: 40270   Dual objective     =         19725.183142
+Iteration: 40788   Dual objective     =         19900.913590
+Iteration: 41625   Dual objective     =         20266.111765
+Iteration: 42517   Dual objective     =         20705.625477
+Iteration: 43484   Dual objective     =         21194.095616
+Iteration: 44158   Dual objective     =         21468.621031
+Iteration: 44786   Dual objective     =         21711.781435
+Iteration: 45639   Dual objective     =         22008.721279
+Iteration: 46012   Dual objective     =         22053.815852
+Iteration: 46690   Dual objective     =         22392.050337
+Iteration: 47284   Dual objective     =         22609.366228
+Iteration: 47873   Dual objective     =         22709.434829
+Iteration: 48379   Dual objective     =         22797.330116
+Iteration: 48860   Dual objective     =         22951.807117
+Iteration: 49352   Dual objective     =         23049.527069
+Iteration: 49785   Dual objective     =         23114.052494
+Iteration: 50247   Dual objective     =         23152.241961
+Elapsed time = 38.30 sec. (10001.40 ticks, 50410 iterations)
+Iteration: 50725   Dual objective     =         23201.904531
+Markowitz threshold set to 0.1
+Iteration: 51175   Dual objective     =         23235.971372
+Iteration: 51821   Dual objective     =         23301.678309
+Iteration: 52470   Dual objective     =         23384.045642
+Iteration: 53060   Dual objective     =         23448.239637
+Iteration: 53703   Dual objective     =         23496.334011
+Iteration: 54412   Dual objective     =         23555.011745
+Iteration: 55154   Dual objective     =         23600.355556
+Iteration: 55829   Dual objective     =         23627.488120
+Iteration: 56589   Dual objective     =         23644.276746
+Iteration: 57292   Dual objective     =         23659.322515
+Iteration: 58076   Dual objective     =         23677.269753
+Iteration: 58693   Dual objective     =         23686.979696
+Iteration: 59325   Dual objective     =         23695.558993
+Iteration: 59990   Dual objective     =         23701.487161
+Iteration: 60564   Dual objective     =         23704.168504
+Removing perturbation.
+
+Barrier solved model.
+
+
+Primal simplex - Optimal:  Objective =  2.3705205492e+04
+Solution time =   67.84 sec.  Iterations = 0 (0)
+Deterministic time = 12777.13 ticks  (188.33 ticks/sec)
+

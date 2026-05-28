@@ -1,0 +1,108 @@
+
+import os
+import pandas as pd
+
+subdir_run  = 'run3_3\\csv'
+
+techs  = [
+'BACKSTOP',
+'IMPELC',
+'PWRBIO',
+'PWRGEO',
+'PWRURN',
+'PWRCOA',
+'PWRHFO',
+'PWRLFO',
+'PWRNGS',
+'PWRHYD',
+'PWRPHS',
+'PHS001OUT',
+'PHS002OUT',
+'BESS_TECH',
+'PWRBATOUT',
+'PWRSOL',
+'PWRWND']
+
+names = {
+'BACKSTOP': 'Backstop',
+'BESS_TECH': 'Batteries',
+'IMPELC': 'Imports',
+'PWRBIO': 'Biomass',
+'PWRCOA': 'Coal',
+'PWRGEO': 'Geothermal',
+'PWRHFO': 'Heavy-fuel oil',
+'PWRHYD': 'Hydro',
+'PWRLFO': 'Light-fuel oil',
+'PWRNGS': 'Natural gas',
+'PWRPHS': 'Pumped hydro',
+'PWRSOL': 'Solar',
+'PWRURN': 'Nuclear',
+'PWRWND': 'Wind'}
+
+colors = {
+'Backstop':       'black',
+'Batteries':      'tab:purple',
+'Imports':        'tab:orange',
+'Biomass':        'forestgreen',
+'Coal':           'slategrey',
+'Geothermal':     'firebrick', 
+'Heavy-fuel oil': 'dimgrey',
+'Hydro':          'tab:blue',
+'Light-fuel oil': 'gray',
+'Natural gas':    'darkgrey',
+'Pumped hydro':   'deepskyblue',
+'Solar':          'gold',
+'Nuclear':        'tab:pink',
+'Wind':           'powderblue'}
+
+index=list(range(2019,2050+1))
+
+### Capacity ###
+
+filename = 'TotalCapacityAnnual.csv'
+filepath = os.path.join(subdir_run,filename)
+
+df_cap = pd.read_csv(filepath)
+df_cap = df_cap.set_index(list(df_cap.columns.values)[:-1])
+
+df_tot = pd.Series(index=index,dtype='float64')
+
+for tech in techs:
+    df = df_cap.loc[df_cap.index.get_level_values('t').str.contains(tech)].groupby(level='y')['TotalCapacityAnnual'].sum()
+    if df.sum() == 0:
+        continue
+    df = df.rename(names[tech])
+    df_tot = pd.concat([df_tot,df],axis=1)
+
+df_tot = df_tot.drop(columns=[0])
+df_tot = df_tot.fillna(0)
+
+ax1 = df_tot.plot.area(xlim=(2019,2050),ylim=(0,50),figsize=(7,7),linewidth=0,color=colors)
+ax1.set_xlabel("Year")
+ax1.set_ylabel("Capacity [GW]")
+
+### Activity ###
+
+filename = 'TotalTechnologyAnnualActivity.csv'
+filepath = os.path.join(subdir_run,filename)
+
+df_prod = pd.read_csv(filepath)
+df_prod = df_prod.set_index(list(df_prod.columns.values)[:-1])
+
+df_tot_prod = pd.Series(index=index,dtype='float64')
+
+for tech in techs:
+    df = df_prod.loc[df_prod.index.get_level_values('t').str.contains(tech)].groupby(level='y')['TotalTechnologyAnnualActivity'].sum()
+    if df.sum() == 0:
+        continue
+    df = df.rename(names[tech])
+    df_tot_prod = pd.concat([df_tot_prod,df],axis=1)
+
+df_tot_prod = df_tot_prod.drop(columns=[0])
+df_tot_prod = df_tot_prod.fillna(0)
+
+df_tot_prod = df_tot_prod*277.78/1000 # PJ to TWh
+
+ax1 = df_tot_prod.plot.area(xlim=(2019,2050),ylim=(0,100),figsize=(7,7),linewidth=0,color=colors)
+ax1.set_xlabel("Year")
+ax1.set_ylabel("Production [TWh]")
